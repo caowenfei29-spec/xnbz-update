@@ -1,7 +1,7 @@
 {
   "version": "1.1.6",
-  "url": "https://testingcf.jsdelivr.net/gh/caowenfei29-spec/xnbz-update@main/app-1.1.5-migration.apk",
-  "url_https": "https://gcore.jsdelivr.net/gh/caowenfei29-spec/xnbz-update@main/app-1.1.5-migration.apk",
+  "url": "https://gcore.jsdelivr.net/gh/caowenfei29-spec/xnbz-update@main/app-1.1.5-migration.apk",
+  "url_https": "https://xnbz-update.oss-cn-beijing.aliyuncs.com/app-1.1.5-migration.bin",
   "sha256": "df2a695f658cc9a6c419819ef048473285823c822f734ca00985820763615c83",
   "size": "4694314",
   "note": "【测试】更新通道连通性测试，无功能变化，看到即说明推送链路通了",
