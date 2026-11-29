@@ -1,0 +1,9 @@
+{
+  "version": "1.1.5",
+  "url": "https://cdn.jsdelivr.net/gh/caowenfei29-spec/xnbz-update@main/app-1.1.5-migration.apk",
+  "url_https": "https://cdn.jsdelivr.net/gh/caowenfei29-spec/xnbz-update@main/app-1.1.5-migration.apk",
+  "sha256": "df2a695f658cc9a6c419819ef048473285823c822f734ca00985820763615c83",
+  "size": "4694314",
+  "note": "更新通道迁移版：仅修复更新地址，功能与1.1.5完全相同",
+  "min_client": "1.0.0"
+}
